@@ -1,8 +1,8 @@
-# Olá, eu sou o Luiz Fernando 👋
+# Olá, eu sou o Luiz Fernando
 
-Analista e Desenvolvedor de Sistemas, com MBA em Design de Interação. Sou professor do Curso Técnico em Informática e professor mediador no ensino superior. Gosto de transformar o conteúdo da sala de aula em projetos reais, que os alunos usam, testam e mostram.
+Sou Analista e Desenvolvedor de Sistemas, com MBA em Design de Interação. Hoje dou aula no Curso Técnico em Informática e também sou professor mediador no ensino superior. O que mais gosto é levar o que a gente vê em sala para projetos de verdade, que os alunos usam e apresentam.
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -14,29 +14,34 @@ Analista e Desenvolvedor de Sistemas, com MBA em Design de Interação. Sou prof
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 🚀 Projetos em destaque
+No dia a dia também uso ferramentas de inteligência artificial para programar, revisar código e testar ideias. Acredito que hoje saber usar a IA com responsabilidade faz parte do trabalho de quem desenvolve.
+
+## Projetos
 
 ### [WorkTech](https://github.com/projetos-plano/worktech)
-Site do evento de tecnologia das turmas do Curso Técnico em Informática do Colégio Plano: mapa do percurso, passaporte de carimbos, minigames de programação e painel de moderação em tempo real.
-🔗 [Ver o site](https://projetos-plano.github.io/worktech/)
+Site que criei para o evento de tecnologia das turmas do Técnico em Informática do Colégio Plano. Tem o mapa do percurso, o passaporte de carimbos, minigames de programação e um painel de moderação em tempo real.
+[Ver o site](https://projetos-plano.github.io/worktech/)
 
 ### [Spott](https://github.com/LuizFer01/spott)
-Site e painel para academias: página pública personalizável e área do dono para gerenciar o conteúdo, com Firebase e GitHub Pages.
-🔗 [Ver o site](https://luizfer01.github.io/spott/)
+Um site para academias, com uma página pública que o dono personaliza e uma área só dele para cuidar do conteúdo. Usei Firebase e GitHub Pages.
+[Ver o site](https://luizfer01.github.io/spott/)
 
 ### [Seminário de Informática](https://github.com/LuizFer01/seminario-informatica)
-Site do Seminário de Inteligência Artificial das turmas de Informática do **Trilhas de Futuro**, programa de cursos técnicos gratuitos do Governo de Minas Gerais. O seminário foi uma colaboração dos professores do curso, e eu criei o site e o **End**, um assistente com 80 temas que tira dúvidas sobre o uso de ferramentas de IA, com fontes, além de um sorteador.
-🔗 [Ver o site](https://luizfer01.github.io/seminario-informatica/)
+O seminário sobre Inteligência Artificial foi feito pelas turmas de Informática do Trilhas de Futuro, programa de cursos técnicos gratuitos do Governo de Minas Gerais, com a colaboração dos professores do curso. Eu criei o site e o End, um assistente com 80 temas que tira dúvidas sobre o uso de ferramentas de IA, sempre mostrando as fontes, e também um sorteador para o evento.
+[Ver o site](https://luizfer01.github.io/seminario-informatica/)
 
-## 🎓 Formação
+## Minha formação
 
-- **MBA em Design de Interação** · UNOPAR
-- **Tecnólogo em Análise e Desenvolvimento de Sistemas** · UNOPAR
+- MBA em Design de Interação, UNOPAR
+- Tecnólogo em Análise e Desenvolvimento de Sistemas, UNOPAR
 
-## 📚 Cursos complementares
+## Meus cursos complementares
 
-Full Stack Web com Node.js, JavaScript e TypeScript · MySQL para Desenvolvedores · Python com Machine Learning · Algoritmos e Lógica de Programação
+- Full Stack Web com Node.js, JavaScript e TypeScript
+- MySQL para Desenvolvedores
+- Python com Machine Learning
+- Algoritmos e Lógica de Programação
 
-## 🌎 Idiomas
+## Idiomas
 
-Português (nativo) · Inglês (intermediário) · Espanhol (intermediário)
+Português (nativo), inglês e espanhol (intermediário).
