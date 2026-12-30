@@ -1,4 +1,4 @@
-# Olá, eu sou o Luiz Fernando
+# Luiz Fernando Vieira Souza
 
 Sou Analista e Desenvolvedor de Sistemas, com MBA em Design de Interação. Hoje dou aula no Curso Técnico em Informática e também sou professor mediador no ensino superior. O que mais gosto é levar o que a gente vê em sala para projetos de verdade, que os alunos usam e apresentam.
 
