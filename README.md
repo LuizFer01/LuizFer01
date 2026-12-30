@@ -32,6 +32,10 @@ Um site para academias, com uma página pública que o dono personaliza e uma á
 O seminário sobre Inteligência Artificial foi feito pelas turmas de Informática do Trilhas de Futuro, programa de cursos técnicos gratuitos do Governo de Minas Gerais, com a colaboração dos professores do curso. Eu criei o site e o End, um assistente com 80 temas que tira dúvidas sobre o uso de ferramentas de IA, sempre mostrando as fontes, e também um sorteador para o evento.
 [Ver o site](https://luizfer01.github.io/seminario-informatica/)
 
+### [Laboratório de C](https://github.com/LuizFer01/laboratorio-de-c)
+Simulador do Code::Blocks que criei para os meus alunos treinarem programação em C em casa, até pelo celular. Ele compila e executa o código de verdade no navegador, mostra os erros do gcc traduzidos para o português e tem um guia que apresenta cada parte da tela.
+[Ver o site](https://luizfer01.github.io/laboratorio-de-c/)
+
 ## Minha formação
 
 - MBA em Design de Interação, UNOPAR
