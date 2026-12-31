@@ -38,8 +38,8 @@ Simulador do Code::Blocks que criei para os meus alunos treinarem programação 
 
 ## Minha formação
 
-- MBA em Design de Interação, UNOPAR
-- Tecnólogo em Análise e Desenvolvimento de Sistemas, UNOPAR
+- Pós-graduação: MBA em Design de Interação, UNOPAR
+- Graduação: Tecnólogo em Análise e Desenvolvimento de Sistemas, UNOPAR
 
 ## Meus cursos complementares
 
